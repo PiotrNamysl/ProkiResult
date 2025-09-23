@@ -69,18 +69,11 @@ public class Result<T> : Result where T : class
     public static Result<T> Success(T data) => new(Status.Success, StatusCode.Ok, data);
     public static Result<T> Success(StatusCode statusCode, T data) => new(Status.Success, statusCode, data);
     public static Result<T> Success(StatusCode statusCode, string message, T data) => new(Status.Success, statusCode, message, data);
-    public new static Result<T> Success(StatusCode statusCode) => new(Status.Warning, statusCode, null);
-    public new static Result<T> Success(StatusCode statusCode, string message) => new(Status.Warning, statusCode, message, null);
 
     public static Result<T> Warning(StatusCode statusCode, T data) => new(Status.Warning, statusCode, data);
     public static Result<T> Warning(StatusCode statusCode, string message, T data) => new(Status.Warning, statusCode, message, data);
-    public new static Result<T> Warning(StatusCode statusCode) => new(Status.Warning, statusCode, null);
-    public new static Result<T> Warning(StatusCode statusCode, string message) => new(Status.Warning, statusCode, message, null);
 
     public static Result<T> Error(StatusCode statusCode, T data) => new(Status.Error, statusCode, data);
     public static Result<T> Error(StatusCode statusCode, string message, T data) => new(Status.Error, statusCode, message, data);
     public static Result<T> Error(StatusCode statusCode, Exception exception, T data) => new(Status.Error, statusCode, exception.Message, data);
-    public new static Result<T> Error(StatusCode statusCode) => new(Status.Warning, statusCode, null);
-    public new static Result<T> Error(StatusCode statusCode, string message) => new(Status.Warning, statusCode, message, null);
-    public new static Result<T> Error(StatusCode statusCode, Exception exception) => new(Status.Warning, statusCode, null);
 }

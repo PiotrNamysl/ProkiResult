@@ -1,19 +1,17 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>netstandard2.0</TargetFramework>
+		<LangVersion>preview</LangVersion>
+		<Nullable>enable</Nullable>
+		<AssemblyVersion>1.0.1</AssemblyVersion>
+		<Title>Proki Result</Title>
+		<Authors>Piotr Namysł</Authors>
+		<PackageIcon>Logo.png</PackageIcon>
+		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+		<VersionPrefix>1.0.1</VersionPrefix>
+	</PropertyGroup>
 
-    <PropertyGroup>
-        <TargetFramework>netstandard2.0</TargetFramework>
-        <LangVersion>preview</LangVersion>
-        <Nullable>enable</Nullable>
-        <AssemblyVersion>1.0.1</AssemblyVersion>
-        <Title>Proki Result</Title>
-        <Authors>Piotr Namysł</Authors>
-        <PackageIcon>Logo.png</PackageIcon>
-    </PropertyGroup>
-
-    <ItemGroup>
-      <None Update="Logo.png">
-        <Pack>True</Pack>
-      </None>
-    </ItemGroup>
-
+	<ItemGroup>
+		<None Include="Logo.png" Pack="true" PackagePath=""/>
+	</ItemGroup>
 </Project>
